@@ -1,1 +1,1 @@
-project name: final project
+project name: Final project
